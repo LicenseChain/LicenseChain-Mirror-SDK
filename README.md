@@ -55,11 +55,27 @@ Store in environment variables or a secrets manager. Rotate via product PATCH/PU
 
 ## Install
 
+**npmjs (recommended):**
+
 ```bash
 npm install @licensechain/mirror-sdk
 ```
 
-Source: [github.com/LicenseChain/LicenseChain-Mirror-SDK](https://github.com/LicenseChain/LicenseChain-Mirror-SDK)
+**GitHub Packages** (same package/version):
+
+```bash
+npm install @licensechain/mirror-sdk --registry=https://npm.pkg.github.com
+```
+
+Or add to `.npmrc` for the scope only:
+
+```ini
+@licensechain:registry=https://npm.pkg.github.com
+```
+
+Authenticate to GitHub Packages with a PAT that has `read:packages` (public packages may still require auth depending on org settings).
+
+Package: [github.com/LicenseChain/LicenseChain-Mirror-SDK/pkgs](https://github.com/LicenseChain/LicenseChain-Mirror-SDK/pkgs/npm/mirror-sdk) · Source: [github.com/LicenseChain/LicenseChain-Mirror-SDK](https://github.com/LicenseChain/LicenseChain-Mirror-SDK)
 
 ## Usage (Node.js / TypeScript)
 
