@@ -1,0 +1,35 @@
+{
+  "name": "@licensechain/mirror-sdk",
+  "version": "1.0.1",
+  "description": "LicenseChain Mirror Payload SDK (strict mode)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "licensechain",
+    "mirror",
+    "checkout",
+    "payload",
+    "sdk"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LicenseChain/LicenseChain-Mirror-SDK.git"
+  },
+  "homepage": "https://github.com/LicenseChain/LicenseChain-Mirror-SDK#readme",
+  "bugs": {
+    "url": "https://github.com/LicenseChain/LicenseChain-Mirror-SDK/issues"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "@types/node": "^24.3.0"
+  }
+}
