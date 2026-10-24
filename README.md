@@ -179,3 +179,5 @@ This SDK targets **LicenseChain Pay** for checkout validation. Core license HTTP
 ## License
 
 MIT
+
+**Runtime:** Node.js **24.x** (patched **24.22.1+**).
