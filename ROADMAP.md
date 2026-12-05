@@ -1,9 +1,14 @@
 # LicenseChain Mirror SDK — Roadmap
 
+## Status
+
+- Last reviewed: 2026-12-05
+- Package `@licensechain/mirror-sdk@1.0.2` builds and typechecks; Node **24.22.1** pin; GitHub Packages publish green on `v1.0.2`.
+
 ## Current
 
-- Package `@licensechain/mirror-sdk@1.0.1` builds and typechecks with TypeScript.
 - Consumed by Pay / WooCommerce checkout mirror payload flows.
+- SECURITY.md + hygiene updates shipped with **v1.0.2**.
 
 ## Next
 
@@ -14,3 +19,4 @@
 ## Non-goals
 
 - Rewriting the documentation kit or expanding the SDK surface without a Pay contract change.
+- Cloudflare or hosting work (out of scope for this package).
