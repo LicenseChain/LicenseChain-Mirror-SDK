@@ -7,9 +7,15 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-05
+
+### Security
+
+- Pin Node tooling to **24.22.1** (Stripe-advised LTS line `FTV37SYWJ`).
+
 ### Changed
 
-- Repository hygiene: expanded `.gitignore`, added `CHANGELOG.md` and `ROADMAP.md`.
+- Repository hygiene: expanded `.gitignore` (IDE, coverage, dist), changelog/roadmap kept current.
 
 ## [1.0.1] - 2026-08-03
 

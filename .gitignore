@@ -6,3 +6,9 @@ node_modules/
 !.env.example
 *.log
 .cache/
+
+.idea/
+.vscode/
+coverage/
+dist/
+*.tsbuildinfo

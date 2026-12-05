@@ -1,6 +1,6 @@
 {
   "name": "@licensechain/mirror-sdk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "LicenseChain Mirror Payload SDK (strict mode)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
